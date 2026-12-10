@@ -312,8 +312,12 @@ th {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 10px;
 }
+.apocalypse-principles .sequence-step img:not(.apocalypse-natural-image),
 .apocalypse-patterns .sequence-step img {
   aspect-ratio: 1;
+}
+.apocalypse-principles .sequence-step img,
+.apocalypse-patterns .sequence-step img {
   max-height: none;
 }
 .apocalypse-principles .sequence-step p,
