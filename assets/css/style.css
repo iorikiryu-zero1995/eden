@@ -289,6 +289,11 @@ th {
   color: var(--text);
   font-size: 13px;
 }
+.firaga-sequence .sequence-step img {
+  aspect-ratio: 1;
+  max-height: none;
+  margin-inline: auto;
+}
 @media (min-width: 1200px) {
   .firaga-block {
     width: 75%;
@@ -297,7 +302,7 @@ th {
     grid-template-columns: repeat(6, minmax(0, 1fr));
   }
   .firaga-sequence .sequence-step img {
-    max-height: clamp(105px, calc((100vh - 420px) * 0.28), 354px);
+    width: min(100%, clamp(105px, calc((100vh - 420px) * 0.28), 354px));
   }
 }
 .apocalypse-principles {
