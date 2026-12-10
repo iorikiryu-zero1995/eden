@@ -324,6 +324,11 @@ th {
   width: 85%;
   margin-inline: auto;
 }
+@media (min-width: 1101px) {
+  .apocalypse-patterns .sequence-step img {
+    width: min(85%, max(160px, calc((100vh - 440px) / 2)));
+  }
+}
 .apocalypse-principles .sequence-step p,
 .apocalypse-patterns .sequence-step p {
   color: var(--text);
@@ -333,9 +338,6 @@ th {
 .apocalypse-principles .sequence-step strong,
 .apocalypse-patterns .sequence-step strong {
   font-size: 26px;
-}
-.apocalypse-patterns .sequence-step a {
-  font-size: 15px;
 }
 .waymark {
   display: inline-flex;
